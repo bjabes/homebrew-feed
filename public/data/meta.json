@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T05:29:57.889Z",
-  "latestSnapshotDate": "2026-12-13",
-  "snapshotCount": 273,
-  "itemCount": 17650,
+  "generatedAt": "2026-12-14T04:49:59.324Z",
+  "latestSnapshotDate": "2026-12-14",
+  "snapshotCount": 274,
+  "itemCount": 17494,
   "windowCounts": {
-    "today": 378,
-    "last7": 2679,
+    "today": 303,
+    "last7": 2982,
     "previous7": 3011,
-    "month": 5690
+    "month": 5993
   }
 }
